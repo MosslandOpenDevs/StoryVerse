@@ -2,8 +2,8 @@
 
 ## Supported Versions
 
-StoryVerse is under active development on the `main` branch. Security fixes land
-on `main`; there is no long-term-support branch yet. Always run the latest
+StoryVerse is an experimental project and is not under active development as of
+2026-12. Any security fixes land on `main`; there is no long-term-support branch yet. Always run the latest
 `main` for security patches.
 
 ## Reporting a Vulnerability

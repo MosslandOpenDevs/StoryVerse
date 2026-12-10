@@ -7,9 +7,11 @@
 
 > **Narrative universe interface where agentic storytelling, visual craft, and operational reliability are engineered together.**
 
-![Status](https://img.shields.io/badge/Status-Active_Development-0ea5e9?style=flat)
+![Status](https://img.shields.io/badge/Status-Experimental-64748b?style=flat)
 ![Domain](https://img.shields.io/badge/Domain-Agentic_Narrative-black?style=flat)
 ![Stack](https://img.shields.io/badge/Stack-Next.js_·_Neo4j_·_Ollama-black?style=flat)
+
+> **Status (2026-12): experimental, not deployed.** The last feature work was in July 2026. No hosted instance is published from this repository; run it locally (see the setup section below).
 
 ---
 
