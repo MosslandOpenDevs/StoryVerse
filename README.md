@@ -366,3 +366,7 @@ Found a vulnerability? Please report it privately — see [SECURITY.md](SECURITY
 ## License
 
 Released under the [MIT License](LICENSE).
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (the December 2026 project status update) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
