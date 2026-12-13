@@ -30,3 +30,7 @@ acknowledge reports within a few business days.
   release to address published advisories.
 - **Secrets**: never commit `.env.local`. Use `storyverse-web/.env.example` as
   the template.
+
+---
+
+Authoring: **AI-assisted · human-reviewed** (the December 2026 support notice) · [AI-Generated Content Labelling Policy v1.0](https://github.com/mossland/Disclosure-and-Materials/blob/main/disclosures/2026/2026-09-16_ai-content-labelling-policy.md)
